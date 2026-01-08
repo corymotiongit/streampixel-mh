@@ -133,6 +133,19 @@ Una vez el servidor esté corriendo:
 3. Haz click en "Conectar" en la interfaz web
 4. Permite el acceso al micrófono si deseas audio bidireccional
 
+## 🌍 Despliegue en Internet
+
+Para exponer el servidor a internet y permitir acceso remoto, consulta la **[Guía de Despliegue](DEPLOYMENT.md)** que incluye:
+
+- **ngrok**: Túnel rápido para pruebas y demos
+- **VPS/Cloud**: Despliegue en AWS, DigitalOcean, Google Cloud
+- **Cloudflare Tunnel**: Túnel gratuito con DDoS protection
+- **Nginx Reverse Proxy**: Configuración SSL y proxy
+- **Configuración HTTPS**: Certificados SSL con Let's Encrypt
+- **Systemd/PM2**: Ejecución como servicio persistente
+
+Ver [DEPLOYMENT.md](DEPLOYMENT.md) para instrucciones detalladas.
+
 ## 📁 Estructura del Proyecto
 
 ```
